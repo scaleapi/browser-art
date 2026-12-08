@@ -1,0 +1,21 @@
+apiVersion: v3
+kind: repository
+metadata:
+  name: "github.com/scaleapi/browser-art"
+  displayName: "browser-art"
+  description: "TODO: describe what browser-art does."
+  owner: "safety-bench"
+  tags:
+    - "team:safety-bench"
+    - "product:browser-art"
+    - "repo:scaleapi/browser-art"
+    - "catalog-version:0.0"
+  links:
+    - name: "browser-art GitHub Repository"
+      type: repo
+      provider: github
+      url: "https://github.com/scaleapi/browser-art"
+    - name: "safety-bench GitHub owning team"
+      type: other
+      provider: github
+      url: "https://github.com/orgs/scaleapi/teams/safety-bench"
